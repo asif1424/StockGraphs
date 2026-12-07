@@ -1,0 +1,12 @@
+# Google Colab provides torch, numpy, pandas, scipy, matplotlib, xgboost, lxml and requests.
+# The notebook installs any of the following that are missing.
+torch
+torch_geometric
+xgboost
+yfinance
+numpy
+pandas
+scipy
+matplotlib
+lxml
+requests

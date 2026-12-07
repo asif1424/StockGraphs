@@ -1,0 +1,14 @@
+universe: 381 of 503 listed stocks with full history | 5282 trading days 2005-01-03 to 2025-12-30
+weekly samples: 1038 dates (2006-01-13 to 2025-11-28) | monthly graphs: 239
+average undirected edges: corr 3162, random 3759, sector 7948
+Industrials               60
+Financials                58
+Information Technology    52
+Health Care               49
+Consumer Discretionary    35
+Consumer Staples          28
+Real Estate               28
+Utilities                 27
+Materials                 19
+Energy                    15
+Communication Services    10
